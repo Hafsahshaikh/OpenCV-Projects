@@ -45,10 +45,11 @@ Added text to the image using OpenCV's `putText()` function.
 
 The `outputs/` folder contains screenshots demonstrating the results of the implemented operations.
 
-## How to Run
 ## Notebook
 
 [Open the Image Processing and Color Space Analysis Notebook](./Image_Processing_and_Color_Space_Analysis_.ipynb)
+
+## How to Run
 1. Open the notebook in Google Colab.
 2. Run the cells in sequence.
 3. Upload an image when prompted.
